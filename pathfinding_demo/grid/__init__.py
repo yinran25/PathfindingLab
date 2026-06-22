@@ -1,0 +1,2 @@
+"""Grid representation and A*."""
+
